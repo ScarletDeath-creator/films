@@ -1,0 +1,18 @@
+#main
+{
+    width: 400px;
+    border: 1px solid black;
+    text-align: center;
+    background-color: rgb(109, 30, 30);
+    color: white;
+    border-radius: 10px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+#main img{
+    margin-top: 30px;
+}
+#container
+{
+    display: flex;
+    justify-content: space-around;
+}
